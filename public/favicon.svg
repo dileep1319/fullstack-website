@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#75B045;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4A7C59;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#grad)" rx="20"/>
+  <g transform="translate(20, 25)">
+    <!-- Graduation Cap -->
+    <path d="M30 20 L10 30 L10 40 L50 55 L90 40 L90 30 Z" fill="#FFFFFF" opacity="0.95"/>
+    <path d="M10 30 L30 20 L50 25 L70 20 L90 30" stroke="#4A7C59" stroke-width="2" fill="none"/>
+    <circle cx="50" cy="30" r="3" fill="#75B045"/>
+    <!-- Tassel -->
+    <line x1="50" y1="30" x2="50" y2="50" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="50" cy="50" r="2" fill="#FFFFFF"/>
+  </g>
+</svg>
+
+

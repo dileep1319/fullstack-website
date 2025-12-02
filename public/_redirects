@@ -1,0 +1,4 @@
+# Netlify redirects file - ensures SPA routing works and static assets are served
+# Static assets are served automatically by Netlify, so we just need to handle routing
+/*    /index.html   200
+

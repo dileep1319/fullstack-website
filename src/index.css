@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Solora-Inspired Academic Theme */
+    --background: 0 0% 98%;
+    --foreground: 150 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 150 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 10% 15%;
+
+    --primary: 75 45% 60%;
+    --primary-foreground: 150 10% 15%;
+
+    --secondary: 150 15% 45%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 150 10% 90%;
+    --muted-foreground: 150 10% 40%;
+
+    --accent: 75 45% 60%;
+    --accent-foreground: 150 10% 15%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 150 10% 85%;
+    --input: 150 10% 85%;
+    --ring: 75 45% 60%;
+
+    --radius: 1.5rem;
+
+    /* Custom Solora Tokens */
+    --sage-dark: 150 15% 45%;
+    --sage-medium: 150 12% 55%;
+    --sage-light: 150 10% 90%;
+    --lime: 75 45% 60%;
+    --lime-bright: 75 55% 70%;
+    --cream: 40 20% 96%;
+    --text-dark: 150 10% 15%;
+    --text-muted: 150 10% 40%;
+    
+    /* Dark Academic Tokens */
+    --dark-academic: 220 30% 6%;       /* #0B1020 */
+    --dark-academic-light: 220 25% 9%; /* #0F1720 */
+    --dark-academic-medium: 220 20% 12%; /* #1A1A12 lighter variant */
+    --gold: 42 45% 55%;                /* #C9A84B */
+    --gold-muted: 42 35% 45%;
+    
+    /* Gradients */
+    --gradient-sage: linear-gradient(135deg, hsl(150 15% 45%), hsl(150 12% 55%));
+    --gradient-overlay: linear-gradient(to bottom, rgba(75, 105, 90, 0.7), rgba(75, 105, 90, 0.85));
+    --gradient-dark-gold: linear-gradient(135deg, hsl(220 30% 6%), hsl(42 45% 20%));
+    
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(150 15% 45% / 0.15);
+    --shadow-card: 0 8px 30px -6px hsl(150 15% 45% / 0.12);
+    --shadow-elegant: 0 10px 40px -10px hsl(42 45% 55% / 0.3);
+    --shadow-glow: 0 0 40px hsl(42 45% 55% / 0.15);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
